@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Delete User</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e6ffe6; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: #2e7d32; /* Dark green heading */
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      width: 250px;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    input[type="submit"] {
+      padding: 10px 20px;
+      background-color: #d9534f; /* Red delete button */
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #c9302c;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Delete Doctor by ID</h2>
+    <form action="delete-user">
+      <input type="text" name="id" placeholder="Enter ID here" required><br>
+      <input type="submit" value="Delete">
+    </form>
+  </div>
+</body>
+</html>

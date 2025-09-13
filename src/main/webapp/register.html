@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Doctor Registration</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+      background: #e6ffe6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+  }
+
+  form input[type="text"],
+  form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+
+  form input[type="submit"] {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  form input[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+  <form action="register-user">
+    <input type="text" name="t1" placeholder="Enter ID">
+    <input type="text" name="t2" placeholder="Enter Name">
+    <input type="text" name="t3" placeholder="Enter Degree">
+    <input type="text" name="t4" placeholder="Enter Experience">
+    <input type="text" name="t5" placeholder="Enter Speciality">
+    <input type="text" name="t6" placeholder="Enter Age">
+    <input type="text" name="t7" placeholder="Enter Available Time">
+    <input type="text" name="t8" placeholder="Enter Fee">
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
